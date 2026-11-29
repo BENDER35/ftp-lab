@@ -1,0 +1,54 @@
+# ftp-lab
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+Cliente FTP interactivo multiplataforma (Windows / Linux / macOS) y servidor local opcional, pensados para aprender ciberseguridad en tu propia red. Todo está escrito con la biblioteca estándar de Python (el cliente no tiene dependencias externas).
+
+## Main files
+
+- `ftp_lab.py`
+- `lab_server.py`
+- `scripts/verify_mirror.sh`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/BENDER35/ftp-lab.git
+cd ftp-lab
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+git clone https://github.com/BENDER35/ftp-lab.git
+cd ftp-lab
+python3 -m pip install -r requirements-dev.txt   # solo para el servidor local
+py -m pip install -r requirements-dev.txt        # solo para el servidor local
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `BENDER35/ftp-lab`
+- GitLab: `BENDER_5000/ftp-lab`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.
