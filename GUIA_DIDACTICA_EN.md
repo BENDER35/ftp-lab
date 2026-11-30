@@ -62,3 +62,9 @@ py -m pip install -r requirements-dev.txt        # solo para el servidor local
 - **dry-run**: simulation that changes nothing.
 
 For more context: Cliente FTP interactivo multiplataforma (Windows / Linux / macOS) y servidor local opcional, pensados para aprender ciberseguridad en tu propia red. Todo está escrito con la biblioteca estándar de Python (el cliente no tiene dependencias externas)..
+
+## Appendix: Windows
+
+1. Install WSL2 with `wsl --install` and work from the Ubuntu distribution.
+2. To sync mirrors from PowerShell, set `GITLAB_TOKEN` or `GH_TOKEN` and run the corresponding `.ps1` in `scripts/`.
+3. Verify with `git status` and `git ls-remote` on both platforms.
