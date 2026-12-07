@@ -1,4 +1,9 @@
-# ftp-lab
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_lab_ftp_loc
+- GitLab: https://gitlab.com/BENDER_5000/sc_lab_ftp_loc
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 [![Mirror a GitLab](https://github.com/BENDER35/ftp-lab/actions/workflows/mirror.yml/badge.svg)](https://github.com/BENDER35/ftp-lab/actions/workflows/mirror.yml)
 [![Pipeline en GitLab](https://gitlab.com/BENDER_5000/ftp-lab/badges/-/pipeline.svg)](https://gitlab.com/BENDER_5000/ftp-lab/-/pipelines)
